@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leleventii.github.io/leleventii-portfolio-site/sitemap-index.xml

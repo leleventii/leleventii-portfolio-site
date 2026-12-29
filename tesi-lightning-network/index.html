@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="it"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1"><link rel="icon" type="image/svg+xml" href="/leleventii-portfolio-site/favicon.svg"><meta name="generator" content="Astro v7.4.2"><title>Demo della tesi sulla Lightning Network | Emanuele Ventilii</title><meta name="description" content="Esplora i risultati simulati della tesi di Emanuele Ventilii sulla liquidità dei canali della Lightning Network."><!-- Canonical --><link rel="canonical" href="https://leleventii.github.io/leleventii-portfolio-site/tesi-lightning-network/"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:url" content="https://leleventii.github.io/leleventii-portfolio-site/tesi-lightning-network/"><meta property="og:title" content="Demo della tesi sulla Lightning Network | Emanuele Ventilii"><meta property="og:description" content="Esplora i risultati simulati della tesi di Emanuele Ventilii sulla liquidità dei canali della Lightning Network."><meta property="og:site_name" content="Emanuele Ventilii | Portfolio"><meta property="og:locale" content="it_IT"><!-- Twitter Cards --><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Demo della tesi sulla Lightning Network | Emanuele Ventilii"><meta name="twitter:description" content="Esplora i risultati simulati della tesi di Emanuele Ventilii sulla liquidità dei canali della Lightning Network."><!-- Schema.org Person (JSON-LD) --><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Emanuele Ventilii","jobTitle":"Junior Full-Stack Developer","url":"https://leleventii.github.io/leleventii-portfolio-site/","sameAs":["https://www.linkedin.com/in/emanuele-ventilii-903aa4274","https://github.com/leleventii"],"knowsAbout":["C#",".NET","Blazor","Python","JavaScript","Web Development"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Università degli Studi di Roma Tor Vergata"},"worksFor":{"@type":"Organization","name":"Italriscossioni"},"address":{"@type":"PostalAddress","addressLocality":"Roma","addressCountry":"IT"}}</script><!-- Script per prevenire il FOUC (Flash of Unstyled Content) del tema --><script>
+			const theme = (() => {
+				if (typeof localStorage !== 'undefined' && localStorage.getItem('theme')) {
+					return localStorage.getItem('theme');
+				}
+				if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+					return 'light';
+				}
+				return 'dark';
+			})();
+			document.documentElement.setAttribute('data-theme', theme);
+		</script><style>html.lenis,html.lenis body{height:auto}.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}.lenis [data-lenis-prevent],.lenis [data-lenis-prevent-wheel],.lenis [data-lenis-prevent-touch],.lenis [data-lenis-prevent-vertical],.lenis [data-lenis-prevent-horizontal]{overscroll-behavior:contain}.lenis.lenis-smooth iframe{pointer-events:none}.lenis.lenis-autoToggle{transition-behavior:allow-discrete;transition-property:overflow;transition-duration:1ms}
+</style><link rel="stylesheet" href="/leleventii-portfolio-site/_astro/Footer.CBsZbu3X.css"><style>.thesis[data-astro-cid-h2g3br4c]{width:100%;max-width:62rem;padding-top:clamp(1.5rem,5vw,3rem);padding-bottom:4rem}.thesis-navigation[data-astro-cid-h2g3br4c]{justify-content:space-between;align-items:center;gap:1rem;margin-bottom:clamp(2rem,6vw,4rem);display:flex}.thesis-navigation[data-astro-cid-h2g3br4c] a[data-astro-cid-h2g3br4c]{color:var(--text-color);text-underline-offset:.25em}.thesis-intro[data-astro-cid-h2g3br4c]{margin-bottom:2rem}.thesis-intro[data-astro-cid-h2g3br4c] h1[data-astro-cid-h2g3br4c]{max-width:18ch;margin:.5rem 0 1rem;font-size:clamp(2.15rem,6vw,4rem);line-height:1.05}.thesis-intro[data-astro-cid-h2g3br4c] p[data-astro-cid-h2g3br4c],.thesis-method[data-astro-cid-h2g3br4c] p[data-astro-cid-h2g3br4c]{max-width:68ch;color:var(--text-muted)}.thesis-method[data-astro-cid-h2g3br4c]{padding:2.5rem 0 0}.thesis-method[data-astro-cid-h2g3br4c] p[data-astro-cid-h2g3br4c]{margin-top:.75rem}.thesis-experiment{border-radius:var(--radius-lg);padding:clamp(1rem,4vw,2rem)}.thesis-controls,.thesis-results{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.25rem 2rem;display:grid}.thesis-controls select{border:1px solid var(--text-muted);border-radius:var(--radius-sm);background:var(--bg-color);color:var(--text-color);font:inherit;margin-top:.5rem;padding:.5rem;display:block}.thesis-slider{grid-template-columns:1fr auto;align-content:start;gap:.5rem;display:grid}.thesis-slider input{width:100%;min-height:2rem;accent-color:var(--accent-primary);grid-column:1/-1}.thesis-bias,.thesis-results strong{font-variant-numeric:tabular-nums}.thesis-results{border-block:1px solid var(--glass-border);margin:1.75rem 0;padding:1.25rem 0}.thesis-results strong{font-family:var(--font-heading);font-size:clamp(2rem,5vw,3rem);line-height:1.25;display:block}.thesis-results small,.thesis-axis{color:var(--text-muted)}.thesis-figure figcaption{margin-bottom:.75rem;font-weight:600}.thesis-chart{border-bottom:1px solid var(--text-muted);grid-template-columns:repeat(13,1fr);align-items:end;gap:clamp(.2rem,1vw,.65rem);height:clamp(8rem,24vw,13rem);display:grid}.thesis-bar{background:var(--accent-primary);border-radius:.2rem .2rem 0 0}.thesis-bar.selected{background:var(--accent-secondary);outline:1px solid var(--text-color);outline-offset:-1px}.thesis-axis{justify-content:space-between;margin-top:.4rem;font-size:.85rem;display:flex}.thesis-data{margin-top:1.25rem}.thesis-data summary{cursor:pointer}.thesis-data table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;margin-top:.5rem;font-size:clamp(.725rem,2.4vw,.9rem)}.thesis-data :is(th,td){border-bottom:1px solid var(--glass-border);text-align:right;padding:.3rem .15rem}.thesis-data :is(th,td):first-child{text-align:left}.thesis-data tr.selected{background:var(--glass-bg);font-weight:700}
+</style></head> <body> <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).load=e,window.dispatchEvent(new Event(`astro:load`))})();</script><script>(function(){function e(t){"@babel/helpers - typeof";return e=typeof Symbol==`function`&&typeof Symbol.iterator==`symbol`?function(e){return typeof e}:function(e){return e&&typeof Symbol==`function`&&e.constructor===Symbol&&e!==Symbol.prototype?`symbol`:typeof e},e(t)}function t(t,n){if(e(t)!=`object`||!t)return t;var r=t[Symbol.toPrimitive];if(r!==void 0){var i=r.call(t,n||`default`);if(e(i)!=`object`)return i;throw TypeError(`@@toPrimitive must return a primitive value.`)}return(n===`string`?String:Number)(t)}function n(n){var r=t(n,`string`);return e(r)==`symbol`?r:r+``}function r(e,t,r){return(t=n(t))in e?Object.defineProperty(e,t,{value:r,enumerable:!0,configurable:!0,writable:!0}):e[t]=r,e}let i=/* @__PURE__ */ new Set([`__proto__`,`constructor`,`prototype`]);{let e={0:e=>a(e),1:e=>n(e),2:e=>new RegExp(e),3:e=>new Date(e),4:e=>new Map(n(e)),5:e=>new Set(n(e)),6:e=>BigInt(e),7:e=>new URL(e),8:e=>new Uint8Array(e),9:e=>new Uint16Array(e),10:e=>new Uint32Array(e),11:e=>1/0*e},t=t=>{let[n,r]=t;return n in e?e[n](r):void 0},n=e=>e.map(t),a=e=>typeof e!=`object`||!e?e:Object.fromEntries(Object.entries(e).map(([e,n])=>[e,t(n)]));class o extends HTMLElement{constructor(...e){super(...e),r(this,`Component`,void 0),r(this,`hydrator`,void 0),r(this,`hydrate`,async()=>{var e;if(!this.hydrator||!this.isConnected)return;let t=(e=this.parentElement)==null?void 0:e.closest(`astro-island[ssr]`);if(t){t.addEventListener(`astro:hydrate`,this.hydrate,{once:!0});return}let n=this.querySelectorAll(`astro-slot`),r={},i=this.querySelectorAll(`template[data-astro-template]`);for(let e of i){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`data-astro-template`)||`default`]=e.innerHTML,e.remove())}for(let e of n){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`name`)||`default`]=e.innerHTML)}let o;try{o=this.hasAttribute(`props`)?a(JSON.parse(this.getAttribute(`props`))):{}}catch(e){let t=this.getAttribute(`component-url`)||`<unknown>`,n=this.getAttribute(`component-export`);throw n&&(t+=` (export ${n})`),console.error(`[hydrate] Error parsing props for component ${t}`,this.getAttribute(`props`),e),e}await this.hydrator(this)(this.Component,o,r,{client:this.getAttribute(`client`)}),this.removeAttribute(`ssr`),this.dispatchEvent(new CustomEvent(`astro:hydrate`))}),r(this,`unmount`,()=>{this.isConnected||this.dispatchEvent(new CustomEvent(`astro:unmount`))})}disconnectedCallback(){document.removeEventListener(`astro:after-swap`,this.unmount),document.addEventListener(`astro:after-swap`,this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute(`await-children`)||document.readyState===`interactive`||document.readyState===`complete`)this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener(`DOMContentLoaded`,e),t.disconnect(),this.childrenConnectedCallback()},t=new MutationObserver(()=>{var t;((t=this.lastChild)==null?void 0:t.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue===`astro:end`&&(this.lastChild.remove(),e())});t.observe(this,{childList:!0}),document.addEventListener(`DOMContentLoaded`,e)}}async childrenConnectedCallback(){let e=this.getAttribute(`before-hydration-url`);e&&await import(e),this.start()}getRetryImportUrl(e){let t=new URL(e,document.baseURI);return t.searchParams.set(`astro-retry`,Date.now().toString()),t.toString()}async importWithRetry(e){try{return await import(e)}catch(t){return await new Promise(e=>setTimeout(e,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let t=this.getAttribute(`component-url`),n=new CustomEvent(`astro:hydration-error`,{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:t}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${t}`,e)}async start(){let e=JSON.parse(this.getAttribute(`opts`)),t=this.getAttribute(`client`);if(Astro[t]===void 0)window.addEventListener(`astro:${t}`,()=>this.start(),{once:!0});else try{await Astro[t](async()=>{let e=this.getAttribute(`renderer-url`);try{let[t,{default:n}]=await Promise.all([this.importWithRetry(this.getAttribute(`component-url`)),e?this.importWithRetry(e):Promise.resolve({default:()=>()=>{}})]),r=this.getAttribute(`component-export`)||`default`;if(r.includes(`.`)){this.Component=t;for(let e of r.split(`.`)){if(i.has(e)||!this.Component||typeof this.Component!=`object`&&typeof this.Component!=`function`||!Object.hasOwn(this.Component,e))throw Error(`Invalid component export path: ${r}`);this.Component=this.Component[e]}}else{if(i.has(r))throw Error(`Invalid component export path: ${r}`);this.Component=t[r]}return this.hydrator=n,this.hydrate}catch(e){return this.handleHydrationError(e),()=>{}}},e,this)}catch(e){this.handleHydrationError(e)}}attributeChangedCallback(){this.hydrate()}}r(o,`observedAttributes`,[`props`]),customElements.get(`astro-island`)||customElements.define(`astro-island`,o)}})();</script><astro-island uid="18LfvG" prefix="r4" component-url="/leleventii-portfolio-site/_astro/Preloader.CCABcagN.js" component-export="default" renderer-url="/leleventii-portfolio-site/_astro/client.BcObbqNw.js" props="{}" ssr client="load" opts="{&quot;name&quot;:&quot;Preloader&quot;,&quot;value&quot;:true}" await-children><div class="preloader-overlay" style="position:fixed;top:0;left:0;width:100%;height:100vh;background:#0B0F19;z-index:999999;display:flex;align-items:center;justify-content:center;color:white;font-family:system-ui, -apple-system, sans-serif;transform:none"><div style="text-align:center;opacity:0;transform:scale(0.9)"><h1 style="font-size:2rem;font-weight:700;margin:0 0 1rem 0;letter-spacing:-0.5px">Emanuele Ventilii</h1><div style="width:200px;height:2px;background:rgba(255,255,255,0.1);overflow:hidden;margin:0 auto;border-radius:2px"><div style="height:100%;background:#2563eb;width:0%"></div></div></div></div><!--astro:end--></astro-island> <astro-island uid="ZOAcR" prefix="r5" component-url="/leleventii-portfolio-site/_astro/ScrollProgress.pYUIbGXX.js" component-export="default" renderer-url="/leleventii-portfolio-site/_astro/client.BcObbqNw.js" props="{}" ssr client="load" opts="{&quot;name&quot;:&quot;ScrollProgress&quot;,&quot;value&quot;:true}" await-children><div style="position:fixed;top:0;left:0;right:0;height:4px;background:var(--accent-primary);transform-origin:0%;z-index:99999;transform:scaleX(0)"></div><!--astro:end--></astro-island> <!-- Cursore personalizzato --> <div class="cursor-dot" id="cursor-dot"></div> <div class="cursor-outline" id="cursor-outline"></div> <!-- Il tag <slot /> è dove Astro inserirà il contenuto delle pagine che usano questo layout -->  <main class="container thesis" data-astro-cid-h2g3br4c> <div class="thesis-navigation" data-astro-cid-h2g3br4c> <a href="/leleventii-portfolio-site/#projects" data-astro-cid-h2g3br4c>← Torna ai progetti</a> <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode" data-astro-cid-l6lhmie6> <!-- Icona Sole (visibile in Dark Mode, per passare a Light) --><svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-l6lhmie6> <circle cx="12" cy="12" r="5" data-astro-cid-l6lhmie6></circle> <line x1="12" y1="1" x2="12" y2="3" data-astro-cid-l6lhmie6></line> <line x1="12" y1="21" x2="12" y2="23" data-astro-cid-l6lhmie6></line> <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" data-astro-cid-l6lhmie6></line> <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" data-astro-cid-l6lhmie6></line> <line x1="1" y1="12" x2="3" y2="12" data-astro-cid-l6lhmie6></line> <line x1="21" y1="12" x2="23" y2="12" data-astro-cid-l6lhmie6></line> <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" data-astro-cid-l6lhmie6></line> <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" data-astro-cid-l6lhmie6></line> </svg> <!-- Icona Luna (visibile in Light Mode, per passare a Dark) --> <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-l6lhmie6> <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" data-astro-cid-l6lhmie6></path> </svg> </button>  <script>
+  const handleToggleClick = () => {
+    const element = document.documentElement;
+    
+    // Aggiungi una classe temporanea per forzare la transizione morbida
+    element.classList.add("theme-transition");
+    
+    const isDark = element.getAttribute("data-theme") === "dark";
+    const newTheme = isDark ? "light" : "dark";
+    
+    element.setAttribute("data-theme", newTheme);
+    localStorage.setItem("theme", newTheme);
+    
+    // Rimuovi la classe dopo l'animazione per non rallentare resize o altre interazioni
+    setTimeout(() => {
+      element.classList.remove("theme-transition");
+    }, 500);
+  }
+
+  document.getElementById("theme-toggle")?.addEventListener("click", handleToggleClick);
+</script> </div> <header class="thesis-intro" data-astro-cid-h2g3br4c> <p data-astro-cid-h2g3br4c>Tesi triennale in Informatica</p> <h1 data-astro-cid-h2g3br4c>Quanto dura una rete di <span class="text-gradient" data-astro-cid-h2g3br4c>canali di pagamento?</span></h1> <p data-astro-cid-h2g3br4c>
+Nella mia tesi sulla Lightning Network ho studiato come i pagamenti verso un piccolo gruppo
+        di commercianti spostano la liquidità. In questa demo puoi cambiare la dimensione della rete
+        e vedere come varia il numero di pagamenti completati prima che un canale esaurisca
+        la liquidità in una direzione.
+</p> </header> <astro-island uid="1D77We" prefix="r3" component-url="/leleventii-portfolio-site/_astro/ThesisExperiment.Bv37FcrA.js" component-export="default" renderer-url="/leleventii-portfolio-site/_astro/client.BcObbqNw.js" props="{&quot;data-astro-cid-h2g3br4c&quot;:[0,true]}" ssr client="load" opts="{&quot;name&quot;:&quot;ThesisExperiment&quot;,&quot;value&quot;:true}" await-children><div class="thesis-experiment glass"><div class="thesis-controls"><label>Dimensione della rete<select><option value="10">10<!-- --> nodi</option><option value="40" selected="">40<!-- --> nodi</option><option value="80">80<!-- --> nodi</option><option value="120">120<!-- --> nodi</option></select></label><div class="thesis-slider"><label for="merchant-bias">Bias verso i commercianti (α)</label><span class="thesis-bias">30<!-- -->%</span><input id="merchant-bias" type="range" min="0" max="12" aria-valuetext="30%" value="6"/></div></div><div class="thesis-results" aria-live="polite" aria-atomic="true"><div><p>Pagamenti medi prima del primo fallimento</p><strong>23.594</strong><small>Intervallo di confidenza al 95% da <!-- -->22.851<!-- --> a <!-- -->24.337</small></div><div><p>Variazione rispetto ad α = 0%</p><strong>-84,9%</strong><small>Riferimento di <!-- -->156.372<!-- --> pagamenti medi</small></div></div><figure class="thesis-figure"><figcaption>Pagamenti medi al variare del bias</figcaption><div class="thesis-chart" aria-hidden="true"><span class="thesis-bar" style="height:100%"></span><span class="thesis-bar" style="height:50.87864599140948%"></span><span class="thesis-bar" style="height:34.85088355094843%"></span><span class="thesis-bar" style="height:26.667694980994728%"></span><span class="thesis-bar" style="height:20.959047637684446%"></span><span class="thesis-bar" style="height:18.262063092711617%"></span><span class="thesis-bar selected" style="height:15.088447182693724%"></span><span class="thesis-bar" style="height:13.333233571495533%"></span><span class="thesis-bar" style="height:11.937098626471343%"></span><span class="thesis-bar" style="height:10.853576353170206%"></span><span class="thesis-bar" style="height:9.67966729682894%"></span><span class="thesis-bar" style="height:8.814802508012603%"></span><span class="thesis-bar" style="height:8.190971272299807%"></span></div><div class="thesis-axis" aria-hidden="true"><span>0%</span><span>30%</span><span>60%</span></div><details class="thesis-data"><summary>Mostra i dati per <!-- -->40<!-- --> nodi</summary><table><thead><tr><th scope="col">Bias</th><th scope="col">Pagamenti medi</th><th scope="col">IC al 95%</th></tr></thead><tbody><tr><th scope="row">0<!-- -->%</th><td>156.372</td><td>140.290<!-- -->–<!-- -->172.455</td></tr><tr><th scope="row">5<!-- -->%</th><td>79.560</td><td>72.365<!-- -->–<!-- -->86.756</td></tr><tr><th scope="row">10<!-- -->%</th><td>54.497</td><td>50.998<!-- -->–<!-- -->57.996</td></tr><tr><th scope="row">15<!-- -->%</th><td>41.701</td><td>40.208<!-- -->–<!-- -->43.194</td></tr><tr><th scope="row">20<!-- -->%</th><td>32.774</td><td>31.325<!-- -->–<!-- -->34.223</td></tr><tr><th scope="row">25<!-- -->%</th><td>28.557</td><td>27.828<!-- -->–<!-- -->29.285</td></tr><tr class="selected"><th scope="row">30<!-- -->%</th><td>23.594</td><td>22.851<!-- -->–<!-- -->24.337</td></tr><tr><th scope="row">35<!-- -->%</th><td>20.850</td><td>20.111<!-- -->–<!-- -->21.588</td></tr><tr><th scope="row">40<!-- -->%</th><td>18.666</td><td>17.981<!-- -->–<!-- -->19.352</td></tr><tr><th scope="row">45<!-- -->%</th><td>16.972</td><td>16.374<!-- -->–<!-- -->17.570</td></tr><tr><th scope="row">50<!-- -->%</th><td>15.136</td><td>14.677<!-- -->–<!-- -->15.596</td></tr><tr><th scope="row">55<!-- -->%</th><td>13.784</td><td>13.435<!-- -->–<!-- -->14.133</td></tr><tr><th scope="row">60<!-- -->%</th><td>12.808</td><td>12.469<!-- -->–<!-- -->13.148</td></tr></tbody></table></details></figure></div><!--astro:end--></astro-island> <section class="thesis-method" aria-labelledby="thesis-method-title" data-astro-cid-h2g3br4c> <h2 id="thesis-method-title" data-astro-cid-h2g3br4c>Come è stato fatto l’esperimento</h2> <p data-astro-cid-h2g3br4c>
+L’esperimento A usa cricche sintetiche, in cui ogni coppia di nodi è collegata,
+        con 50 unità di liquidità iniziale per lato del canale. Il parametro α è la probabilità
+        di scegliere il destinatario soltanto tra i commercianti. Con α = 0% il destinatario
+        è scelto uniformemente tra i nodi diversi dal mittente.
+</p> <p data-astro-cid-h2g3br4c>
+Il grafico usa i risultati di 12 simulazioni Python per ciascuna combinazione.
+        I controlli esplorano i risultati già calcolati e ogni dimensione della rete ha una propria scala verticale.
+</p> </section> </main> <footer class="footer" data-astro-cid-jo6i4kqk> <div class="container footer-content" data-astro-cid-jo6i4kqk> <p data-astro-cid-jo6i4kqk>&copy; 2026 Emanuele Ventilii. All rights reserved.</p> <p class="built-with" data-astro-cid-jo6i4kqk>
+Built with <a href="https://astro.build/" target="_blank" data-astro-cid-jo6i4kqk>Astro</a> & Vanilla CSS.
+</p> </div> </footer>  <!-- Script Custom (Cursore e Scroll Animations) --> <script>
+			// 1. Cursore Personalizzato
+			const cursorDot = document.getElementById('cursor-dot');
+			const cursorOutline = document.getElementById('cursor-outline');
+			let cursorTimeout;
+			
+			if (cursorDot && cursorOutline && window.matchMedia("(pointer: fine)").matches) {
+				// Nascondi il cursore quando si scorre la pagina
+				window.addEventListener('scroll', () => {
+					cursorDot.style.opacity = '0';
+					cursorOutline.style.opacity = '0';
+				});
+
+				window.addEventListener('mousemove', function(e) {
+					// Riappari quando il mouse si muove
+					cursorDot.style.opacity = '1';
+					cursorOutline.style.opacity = '1';
+
+					const posX = e.clientX;
+					const posY = e.clientY;
+					
+					// Muovi il pallino istantaneamente
+					cursorDot.style.left = `${posX}px`;
+					cursorDot.style.top = `${posY}px`;
+					
+					// Muovi l'outline con un piccolo ritardo (usando animate per fluidità)
+					cursorOutline.animate({
+						left: `${posX}px`,
+						top: `${posY}px`
+					}, { duration: 500, fill: "forwards" });
+
+					// Nascondi automaticamente dopo 2 secondi di inattività
+					clearTimeout(cursorTimeout);
+					cursorTimeout = setTimeout(() => {
+						cursorDot.style.opacity = '0';
+						cursorOutline.style.opacity = '0';
+					}, 2000);
+				});
+
+				// Effetto hover su link e bottoni
+				const interactiveElements = document.querySelectorAll('a, button, .glass');
+				interactiveElements.forEach(el => {
+					el.addEventListener('mouseenter', () => {
+						document.body.classList.add('cursor-hover');
+					});
+					el.addEventListener('mouseleave', () => {
+						document.body.classList.remove('cursor-hover');
+					});
+				});
+			}
+
+			// 2. Animazioni allo Scroll (Intersection Observer)
+			const observerOptions = {
+				root: null,
+				rootMargin: '0px',
+				threshold: 0.1 // Si attiva quando il 10% dell'elemento è visibile
+			};
+
+			const observer = new IntersectionObserver((entries, observer) => {
+				entries.forEach(entry => {
+					if (entry.isIntersecting) {
+						entry.target.classList.add('show');
+						observer.unobserve(entry.target); // Smette di osservare una volta apparso
+					}
+				});
+			}, observerOptions);
+
+			// Aggiunge l'observer a tutti gli elementi con classe fade-in
+			document.querySelectorAll('.fade-in').forEach(el => {
+				observer.observe(el);
+			});
+		</script><script type="module" src="/leleventii-portfolio-site/_astro/Layout.astro_astro_type_script_index_0_lang.DlHgwJCs.js"></script></body> </html>
